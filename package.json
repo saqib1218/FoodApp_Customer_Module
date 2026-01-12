@@ -1,0 +1,21 @@
+{
+  "name": "foodapp-customer-module",
+  "version": "1.0.0",
+  "description": "Framework-agnostic reusable customer module for FoodApp.",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "type": "commonjs",
+  "license": "MIT",
+  "keywords": [
+    "customer",
+    "preferences",
+    "module",
+    "foodapp"
+  ],
+  "engines": {
+    "node": ">=14"
+  },
+  "files": [
+    "src/"
+  ]
+}

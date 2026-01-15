@@ -17,5 +17,8 @@
   },
   "files": [
     "src/"
-  ]
+  ],
+  "dependencies": {
+    "db-service": "github:riwayatOfficialRepo/riwayat-database-manager"
+  }
 }
